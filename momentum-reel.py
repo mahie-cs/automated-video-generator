@@ -1,5 +1,5 @@
 """
-Momentum reel v4  -  20 s vertical (1080x1920) promo video, 60 fps, with 15s main scenes and 5s end pause.
+Momentum reel -  20 s vertical (1080x1920) promo video, 60 fps, with 15s main scenes and 5s end pause.
 
 What it does
   * 15 seconds of animated scenes with 3s per transition/scene, followed by a 5-second static hold/pause at the end.
