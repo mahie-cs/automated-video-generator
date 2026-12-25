@@ -61,3 +61,7 @@ You can easily customize the reel by modifying parameters in the script:
 - **Resolution & Framerate**: Adjust `W`, `H`, `FPS`, and `DUR` constants.
 - **Scenes & Timing**: Configure `BOUNDS`, `SCENES`, and `TAPS` to match your feature highlights and pauses.
 - **Audio**: Swap out background tracks and adjust timing offsets.
+
+---
+
+Usage of AI can be very beneficial for this kind of work. Since it's just python, make small local models are also capable of creating "good enough" videos.
